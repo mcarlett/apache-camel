@@ -497,7 +497,7 @@
   "groupId" : "org.apache.camel",
   "artifactId" : "camel-test-infra-postgres",
   "version" : "4.21.0-SNAPSHOT",
-  "serviceVersion" : "pg18"
+  "serviceVersion" : "pg19"
 }, {
   "service" : "org.apache.camel.test.infra.microprofile.lra.services.MicroprofileLRAInfraService",
   "description" : "Transaction Manager for microservices that is based on the SAGA pattern for distributed transaction.",
