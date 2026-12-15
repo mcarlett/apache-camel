@@ -297,7 +297,7 @@
   "groupId" : "org.apache.camel",
   "artifactId" : "camel-test-infra-xmpp",
   "version" : "4.21.0-SNAPSHOT",
-  "serviceVersion" : "0.3"
+  "serviceVersion" : "0.4"
 }, {
   "service" : "org.apache.camel.test.infra.pulsar.services.PulsarInfraService",
   "description" : "Apache Pulsar is a distributed messaging and streaming platform",
